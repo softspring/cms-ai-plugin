@@ -10,7 +10,7 @@
         "softspring/cms-bundle": "^6.0@dev",
         "softspring/cms-mcp-plugin": "^6.0@dev",
         "softspring/form-schema": "^6.0@dev",
-        "symfony/ai-bundle": "^0.10",
+        "symfony/ai-bundle": "^0.15",
         "symfony/dependency-injection": "^6.4 || ^7.4 || ^8.0",
         "symfony/form": "^6.4 || ^7.4 || ^8.0",
         "symfony/framework-bundle": "^6.4 || ^7.4 || ^8.0",
