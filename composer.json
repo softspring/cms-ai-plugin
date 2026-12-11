@@ -31,7 +31,7 @@
         "phpstan/phpstan": "^2.1 <2.4",
         "phpunit/phpunit": "^12.5",
         "rector/rector": "^2.6.7",
-        "softspring/cms-seo-plugin": "6.0.*@dev",
+        "softspring/cms-seo-plugin": "6.1.*@dev",
         "symfony/polyfill-php85": "^1.33",
         "symfony/web-profiler-bundle": "^6.4 || ^7.4 || ^8.0",
         "symfony/yaml": "^6.4 || ^7.4 || ^8.0"
